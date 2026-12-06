@@ -5,7 +5,7 @@ After=network.target
 [Service]
 Type=simple
 User=deploy
-WorkingDirectory=/home/deploy/nextjs-vps-demo/.next/standalone
+WorkingDirectory=/home/deploy/app/current/
 ExecStart=/usr/bin/node server.js
 Environment=NODE_ENV=production
 Environment=HOSTNAME=127.0.0.1
