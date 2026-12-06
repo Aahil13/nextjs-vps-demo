@@ -37,5 +37,6 @@ jobs:
 
       - name: Upload and activate
         run: |
+          scp deploy/activate.sh deploy/rollback.sh deploy@${{ secrets.SSH_HOST }}:~/app/
           scp release.tar.gz deploy@${{ secrets.SSH_HOST }}:/tmp/release.tar.gz
           ssh deploy@${{ secrets.SSH_HOST }} '~/app/activate.sh /tmp/release.tar.gz'

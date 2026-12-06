@@ -12,6 +12,8 @@ KEEP=5
 echo "==> Unpacking release $RELEASE"
 mkdir -p "$NEW"
 tar -xzf "$TARBALL" -C "$NEW"
+mkdir -p "$APP_DIR/shared/cache" "$NEW/.next"
+ln -sfn "$APP_DIR/shared/cache" "$NEW/.next/cache"
 rm -f "$TARBALL"
 
 echo "==> Switching to the new release"
