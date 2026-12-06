@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main style={{ padding: "2rem" }}>
-      <h1>Next.js on a VPS</h1>
+      <h1>Next.js on a VPS (v2)</h1>
       <ul>
         <li><Link href="/about">Static page</Link></li>
         <li><Link href="/dynamic">Dynamic page</Link></li>
