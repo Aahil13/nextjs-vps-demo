@@ -21,7 +21,7 @@ sudo systemctl restart nextjs
 
 echo "==> Checking the app responds"
 for i in $(seq 1 10); do
-  if curl -fsS -o /dev/null http://127.0.0.1:3000/; then
+  if curl -fs -o /dev/null http://127.0.0.1:3000/; then
     echo "==> Deployed $RELEASE"
     break
   fi
