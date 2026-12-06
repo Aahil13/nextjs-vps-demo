@@ -9,6 +9,7 @@ export default function Home() {
         <li><Link href="/dynamic">Dynamic page</Link></li>
         <li><Link href="/isr">ISR page</Link></li>
         <li><Link href="/image">Image page</Link></li>
+        <li><Link href="/uploads">Uploads</Link></li>
       </ul>
     </main>
   );
