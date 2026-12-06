@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Unpack a release archive and make it live.
+# Unpack a release archive and make it  live.
 set -euo pipefail
 
 TARBALL="$1"
